@@ -1,0 +1,19 @@
+{
+  "name": "pi-orca-bot-mention",
+  "version": "0.1.0",
+  "description": "@-mention Orca bots from Pi running in an Orca terminal, like the Orca Chat UI's bot mentions.",
+  "keywords": ["pi-package", "pi-extension", "orca", "orca-bots"],
+  "license": "MIT",
+  "author": "pstanton237",
+  "repository": { "type": "git", "url": "git+https://github.com/pstanton237/pi-orca-bot-mention.git" },
+  "homepage": "https://github.com/pstanton237/pi-orca-bot-mention#readme",
+  "bugs": "https://github.com/pstanton237/pi-orca-bot-mention/issues",
+  "type": "module",
+  "files": ["extensions/", "README.md", "CHANGELOG.md", "LICENSE"],
+  "pi": { "extensions": ["./extensions/orca-bot-mention.ts"] },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "scripts": { "test": "node --experimental-strip-types --test test/*.test.ts" }
+}
